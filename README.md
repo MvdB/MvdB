@@ -1,6 +1,6 @@
 # Hi, I'm Michael van den Berg
 
-Head of Digital Strategy & Development. My remit spans digital strategy, enterprise and data architecture, central technology and data platforms, and AI governance.
+Head of Digital Strategy & Development, accountable for the organisation-wide technology strategy and roadmap. My remit includes enterprise and data architecture, central technology and data platforms, and AI governance.
 
 I translate strategy into operating platforms: shaping digital and AI strategy, designing governance and security structures, and staying hands-on through prototypes and open-source work.
 
@@ -24,7 +24,7 @@ I also run [SouthByte](https://southbyte.de/), an independent AI-governance advi
 
 ## Current Focus
 
-My current work centres around building sustainable digital and AI capabilities within organisations.
+I am focused on building sustainable digital and AI capabilities within organisations.
 
 - Designing and operating a central organisational AI platform
 - Establishing AI-governance frameworks, including risk assessment, lifecycle management, and compliance controls
@@ -35,28 +35,7 @@ My current work centres around building sustainable digital and AI capabilities 
 
 ## Leadership
 
-I lead a cross-functional team responsible for:
-
-- Requirements engineering and demand management  
-- GIS systems, data integration, and business intelligence
-- Enterprise and data architecture practice, including EAM (LeanIX)
-- Solution architecture and technology evaluation  
-- Security, quality and compliance across the IT portfolio  
-
----
-
-## How I Work
-
-My work connects three layers:
-
-**Strategy**  
-Shaping digital and AI strategy and aligning technology initiatives with organisational goals.
-
-**Architecture**  
-Designing enterprise platforms, governance models and system landscapes.
-
-**Engineering**  
-Building prototypes, exploring technologies and contributing to open-source projects to stay close to real operational constraints.
+I lead a cross-functional team spanning requirements and demand management, enterprise and data architecture, technology and data platforms, and security, quality, and compliance across the IT portfolio.
 
 ---
 
@@ -69,22 +48,18 @@ Building prototypes, exploring technologies and contributing to open-source proj
 - Docker- and Kubernetes-based AI services
 
 ### Architecture & Governance
-- Digital Strategy & Roadmap
-- Enterprise and Data Architecture with LeanIX
-- ITIL 4 practices  
-- AI governance & risk assessment  
+- Enterprise and Data Architecture
+- ITIL 4 governance practices
+- AI governance and risk assessment
 - ISO/IEC 42001 (AI Management Systems)
-
-### Languages & Scripting
-- Python  
-- PowerShell & Bash  
-- Java (historical)
 
 ---
 
-## Open Source
+## Selected Work
 
-I contribute to the AI and data-governance ecosystem, including [German PII recognizers for Microsoft Presidio](https://github.com/data-privacy-stack/presidio/commits?author=MvdB). My interests include PII detection, LLM guardrails, and secure AI-platform patterns.
+- [SouthByte](https://southbyte.de/) - Independent AI-governance advisory for small and medium-sized organisations
+- [Model evaluations](https://results.southbyte.de/) - Public on-prem LLM evaluation results
+- [Microsoft Presidio contributions](https://github.com/data-privacy-stack/presidio/commits?author=MvdB) - German PII recognizers for an open-source data-protection framework
 
 ---
 
@@ -95,5 +70,3 @@ I contribute to the AI and data-governance ecosystem, including [German PII reco
 - **GitHub:** https://github.com/MvdB  
 
 ---
-
-> _Digital transformation requires clarity, governance, and purposeful innovation._
