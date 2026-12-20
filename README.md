@@ -12,12 +12,13 @@ I also run [SouthByte](https://southbyte.de/), an independent AI-governance advi
 
 <p align="left">
   <img src="42001leadimplementer.png" width="110" />
+  <img src="aigp.png" width="110" />
   <img src="itil4_sl.png" width="110" />
   <img src="ico_pt_prof.png" width="110" />
+  
 </p>
 
 ### In Progress
-- **IAPP – AIGP (AI Governance Professional)**
 - **ITIL 5 – Bridge Course**
 
 ---
