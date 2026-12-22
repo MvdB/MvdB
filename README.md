@@ -15,11 +15,13 @@ I also run [SouthByte](https://southbyte.de/), an independent AI-governance advi
   <img src="aigp.png" width="110" />
   <img src="itil4_sl.png" width="110" />
   <img src="ico_pt_prof.png" width="110" />
+  <img src="itil5_5.png" width="110" />
+
   
 </p>
 
 ### In Progress
-- **ITIL 5 – Bridge Course**
+- **ISO/IEC 42001 Lead Auditor (PECB)**
 
 ---
 
