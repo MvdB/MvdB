@@ -11,11 +11,11 @@ I also run [SouthByte](https://southbyte.de/), an independent AI-governance advi
 ## Certifications
 
 <p align="left">
-  <img src="42001leadimplementer.png" width="110" />
-  <img src="aigp.png" width="110" />
-  <img src="itil4_sl.png" width="110" />
-  <img src="ico_pt_prof.png" width="110" />
-  <img src="itil5_f.png" width="110" />
+  <img src="42001leadimplementer.png" width="150" />
+  <img src="aigp.png" width="150" />
+  <img src="itil4_sl.png" width="150" />
+  <img src="ico_pt_prof.png" width="150" />
+  <img src="itil5_f.png" width="150" />
 
   
 </p>
